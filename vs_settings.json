@@ -1,0 +1,71 @@
+{
+    "editor.fontSize": 18,
+    "editor.lineHeight": 30,
+    "editor.fontFamily": "JetBrains Mono",
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.fontLigatures": true,
+    "settingsSync.ignoredExtensions": [],
+    "settingsSync.ignoredSettings": [],
+    "github.copilot.advanced": {},
+    "security.workspace.trust.untrustedFiles": "open",
+    "redhat.telemetry.enabled": false,
+    "terminal.integrated.fontFamily": "DejaVuSansM Nerd Font",
+    "terminal.integrated.fontSize": 18,
+    "extensions.confirmedUriHandlerExtensionIds": [
+      "ms-dotnettools.dotnet-interactive-vscode",
+      "ms-dotnettools.vscode-dotnet-pack"
+    ],
+    "git.openRepositoryInParentFolders": "never",
+    "workbench.iconTheme": "material-icon-theme",
+    "cSpell.enabled": false,
+    "workbench.editor.enablePreview": false,
+    "workbench.startupEditor": "newUntitledFile",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "azure.resourceFilter": [
+      "0ad39047-c378-4fe8-bbc0-4de4003a34c1/81fad219-5471-431a-b6f5-6d6d1c4610d9"
+    ],
+    "debug.console.fontSize": 16,
+    "workbench.colorCustomizations": {
+      "terminal.background": "#090300",
+      "terminal.foreground": "#A5A2A2",
+      "terminalCursor.background": "#A5A2A2",
+      "terminalCursor.foreground": "#A5A2A2",
+      "terminal.ansiBlack": "#090300",
+      "terminal.ansiBlue": "#01A0E4",
+      "terminal.ansiBrightBlack": "#5C5855",
+      "terminal.ansiBrightBlue": "#01A0E4",
+      "terminal.ansiBrightCyan": "#B5E4F4",
+      "terminal.ansiBrightGreen": "#01A252",
+      "terminal.ansiBrightMagenta": "#A16A94",
+      "terminal.ansiBrightRed": "#DB2D20",
+      "terminal.ansiBrightWhite": "#F7F7F7",
+      "terminal.ansiBrightYellow": "#FDED02",
+      "terminal.ansiCyan": "#B5E4F4",
+      "terminal.ansiGreen": "#01A252",
+      "terminal.ansiMagenta": "#A16A94",
+      "terminal.ansiRed": "#DB2D20",
+      "terminal.ansiWhite": "#A5A2A2",
+      "terminal.ansiYellow": "#FDED02"
+    },
+    "github.copilot.editor.enableAutoCompletions": true,
+    "explorer.compactFolders": false,
+    "workbench.sideBar.location": "left",
+    "terminal.integrated.defaultLocation": "view",
+    "[jsonc]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "dotnet.help.firstView": "gettingStarted",
+    "explorer.autoReveal": true,
+    "files.autoSave": "afterDelay",
+    "dotnet.completion.showCompletionItemsFromUnimportedNamespaces": true,
+    "[html]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "git.suggestSmartCommit": false,
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "workbench.colorTheme": "Dracula Theme",
+    "editor.accessibilitySupport": "off"
+  }
+  
